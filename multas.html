@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar de Multas - Multas Registradas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Radar de Multas - Sistema IoT</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="buscar.html">Buscar Veículo</a></li>
+        <li><a href="multas.html" class="ativo">Multas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="multas">
+      <h2>Lista de Multas Registradas</h2>
+      <p>Confira abaixo todas as multas registradas pelo sistema de radar IoT.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Placa</th>
+            <th>Cor</th>
+            <th>Modelo</th>
+            <th>Valor da Multa</th>
+            <th>Data</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ABC-1234</td>
+            <td>Preto</td>
+            <td>Fiat Uno</td>
+            <td>R$ 150,00</td>
+            <td>07/11/2025</td>
+            <td><span class="pendente">Pendente</span></td>
+          </tr>
+          <tr>
+            <td>XYZ-9876</td>
+            <td>Branco</td>
+            <td>Honda Civic</td>
+            <td>R$ 350,00</td>
+            <td>05/11/2025</td>
+            <td><span class="pago">Pago</span></td>
+          </tr>
+          <tr>
+            <td>KLM-4567</td>
+            <td>Vermelho</td>
+            <td>Volkswagen Gol</td>
+            <td>R$ 200,00</td>
+            <td>03/11/2025</td>
+            <td><span class="pendente">Pendente</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Projeto Radar IoT - SENAI</p>
+  </footer>
+
+</body>
+</html>
